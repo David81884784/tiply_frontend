@@ -20,8 +20,8 @@ import PersonalPage from './pages/PersonalPage';
     const isUserProfile = location.pathname.startsWith('/user/');
 
     return (
-<div className="w-full min-h-screen m-0 p-4 sm:p-6 md:p-8 overflow-x-hidden border-none outline-none ring-0 shadow-none bg-gradient-to-tr from-[#0f172a] to-[#1e293b] text-white">
-
+<div className="w-screen min-h-screen overflow-x-hidden bg-gradient-to-tr from-[#0f172a] to-[#1e293b] text-white">
+  <div className="max-w-7xl mx-auto px-4 sm:px-6 md:px-8">
           
         
         {!isUserProfile && !location.pathname.startsWith('/account') && <Navbar />}
@@ -42,6 +42,7 @@ import PersonalPage from './pages/PersonalPage';
             <Route path="profile" element={<ProfileSettings />} />
           </Route>
         </Routes>
+        </div>
       </div>
     );
   }

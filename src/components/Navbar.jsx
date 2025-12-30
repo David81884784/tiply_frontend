@@ -43,15 +43,37 @@ export default function Navbar() {
         </Link>
 
         {/* Linkuri */}
-        <div className="md:hidden">
-  <button onClick={() => setShowDropdown(!showDropdown)}>
-    {showDropdown ? '✖' : '☰'}
+        <div className="relative md:hidden">
+  <button
+    onClick={() => setShowDropdown(!showDropdown)}
+    className="text-2xl"
+  >
+    {showDropdown ? "✖" : "☰"}
   </button>
+
   {showDropdown && (
-    <div className="absolute top-full right-0 mt-2 w-48 bg-[#1f1b2e]/95 rounded-xl shadow-xl p-2 flex flex-col gap-2 z-50">
-      <Link to="/about" className="text-white hover:text-purple-300 transition" onClick={() => setShowDropdown(false)}>Despre Companie</Link>
-      <Link to="/start" className="text-white hover:text-purple-300 transition" onClick={() => setShowDropdown(false)}>Cum Încep</Link>
-      <Link to="/personal" className="text-white hover:text-purple-300 transition" onClick={() => setShowDropdown(false)}>Pentru Personal</Link>
+    <div className="absolute right-2 top-full mt-2 w-48 max-w-[90vw] bg-[#1f1b2e]/95 rounded-xl shadow-xl p-3 flex flex-col gap-2 z-50">
+      <Link
+        to="/about"
+        className="text-white hover:text-purple-300 transition"
+        onClick={() => setShowDropdown(false)}
+      >
+        Despre Companie
+      </Link>
+      <Link
+        to="/start"
+        className="text-white hover:text-purple-300 transition"
+        onClick={() => setShowDropdown(false)}
+      >
+        Cum Încep
+      </Link>
+      <Link
+        to="/personal"
+        className="text-white hover:text-purple-300 transition"
+        onClick={() => setShowDropdown(false)}
+      >
+        Pentru Personal
+      </Link>
     </div>
   )}
 </div>
